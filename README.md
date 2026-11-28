@@ -13,9 +13,9 @@ dandara-web-design-v2/
 ├── js/
 │   └── main.js         # الترجمة EN/AR، القائمة، الظهور عند التمرير، النموذج، السنة
 ├── assets/
-│   ├── logo.png        # الشعار (من Project 1.png الأصلي)
+│   ├── Project 1.png    # الشعار
 │   ├── favicon.png     # أيقونة المتصفح
-│   └── dandara-travels.jpg  # صورة مشروع Dandara Travels (من dandara catalog.jfif)
+│   └── dandara catalog.jfif  # صورة مشروع Dandara Travels
 ├── sitemap.xml
 ├── LICENSE             # Mozilla Public License 2.0 (كما في الأصل)
 └── README.md           # هذا الملف
