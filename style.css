@@ -321,6 +321,11 @@
       color: var(--green-light);
     }
 
+    /* Hide the "Download App" button when the site is viewed inside the DWD Android app */
+    body.in-app [data-key="hero_btn_app"] {
+      display: none;
+    }
+
     .hero-visual {
       position: relative;
       height: 500px;
