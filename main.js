@@ -1074,6 +1074,17 @@
     }
 
 
+    /* HIDE "DOWNLOAD APP" BUTTON INSIDE THE APP */
+    /* The DWD Android app adds "DWDApp" to its user agent; in a normal browser the button stays visible. */
+    if (
+      typeof navigator !== "undefined" &&
+      navigator.userAgent &&
+      navigator.userAgent.indexOf("DWDApp") !== -1
+    ) {
+      document.body.classList.add("in-app");
+    }
+
+
     /* INITIALIZE LANGUAGE */
 
     setLanguage(
