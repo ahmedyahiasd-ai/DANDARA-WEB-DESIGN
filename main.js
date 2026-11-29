@@ -351,7 +351,10 @@
           "See it live, <span>not as a mockup.</span>",
 
         live_box_desc:
-          "Dandara Travels is online right now — a travel and transport platform. Open the real site and explore it.",
+          "Two live websites are online right now — open them and use the real sites.",
+
+        live_box_projects:
+          "2 live websites",
 
         live_box_btn_page:
           "View Live Work →",
@@ -733,7 +736,10 @@
           "شاهده مباشرة، <span>وليس كنموذج.</span>",
 
         live_box_desc:
-          "ترحيلات دندرة متاحة الآن على الإنترنت — منصة سفر وترحيلات. افتح الموقع الحقيقي وتصفحه.",
+          "موقعان مباشران متاحان الآن على الإنترنت — افتحهما واستخدم المواقع الحقيقية.",
+
+        live_box_projects:
+          "موقعان مباشران",
 
         live_box_btn_page:
           "عرض الأعمال الحية ←",
