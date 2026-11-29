@@ -339,7 +339,7 @@
           "Live Work | DANDARA (دندرة) | Web Design in Sudan",
 
         page_desc_live:
-          "Live work from DANDARA (دندرة): Dandara Travels, a travel and transport platform, live now at dandara-travels.vercel.app.",
+          "Live work from DANDARA (دندرة): Dandara Travels, a travel and transport platform, and Dandara Gen.set, a generator maintenance website — both live now.",
 
         live_badge:
           "● Live",
@@ -367,6 +367,15 @@
 
         live_card_desc:
           "A travel and transport platform by DANDARA, live now.",
+
+        live_card2_cat:
+          "Generator Maintenance Website",
+
+        live_card2_title:
+          "Dandara Gen.set",
+
+        live_card2_desc:
+          "A generator maintenance website by DANDARA — maintenance, spare parts and buying and selling generators, live now.",
 
         live_btn_work:
           "See All Work",
@@ -712,7 +721,7 @@
           "أعمال حية | DANDARA (دندرة) | تصميم مواقع في السودان",
 
         page_desc_live:
-          "أعمال حية من DANDARA (دندرة): ترحيلات دندرة، منصة سفر وترحيلات، مباشرة الآن على dandara-travels.vercel.app.",
+          "أعمال حية من DANDARA (دندرة): ترحيلات دندرة، منصة سفر وترحيلات، ودندرة Gen.set، موقع صيانة مولدات — كلاهما مباشر الآن.",
 
         live_badge:
           "● مباشر",
@@ -740,6 +749,15 @@
 
         live_card_desc:
           "منصة سفر وترحيلات من DANDARA، مباشرة الآن.",
+
+        live_card2_cat:
+          "موقع صيانة مولدات",
+
+        live_card2_title:
+          "Dandara Gen.set",
+
+        live_card2_desc:
+          "موقع صيانة مولدات من DANDARA — صيانة وإصلاح وقطع غيار وشراء وبيع المولدات، مباشر الآن.",
 
         live_btn_work:
           "عرض كل الأعمال",
