@@ -1328,6 +1328,10 @@ textarea:focus-visible {
     );
 }
 
+.live-card + .live-card {
+  margin-top: 28px;
+}
+
 .live-card-image img {
   width: 100%;
   height: 100%;
